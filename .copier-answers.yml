@@ -1,0 +1,13 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 2025.11.21-16-g602915c
+_src_path: gh:scientific-python/cookie
+backend: hatch
+docs: mkdocs
+email: isaquefd@gmail.com
+full_name: Isaque Dutra
+license: MIT
+org: dutra
+project_name: pyCluster
+project_short_description: A bridge between lenstool and lenstronomy.
+url: https://github.com/dutra/pyCluster
+vcs: false
